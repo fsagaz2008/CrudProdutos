@@ -19,4 +19,4 @@ pelo Terminal (`MenuProdutos`) ou por uma janela (`TelaProdutos`).
 
 ## Autor
 
-João Sagaz Melo - [github.com/fsagaz2008](http://github.com/fsagaz2008/Crud-Produtos-Empresa)
+Fernando Sagaz Melo - [github.com/fsagaz2008](http://github.com/fsagaz2008/Crud-Produtos-Empresa)
