@@ -4,7 +4,7 @@ import java.sql.SQLException;
 
 public class TesteConexao {
     public static void main(String[] args) {
-        String url = "jdbc:mysql://localhost:3306/empresa_b";
+        String url = "jdbc:mysql://localhost:3306/empresa_a";
         String usuario = "root";
         String senha = "root";
 
