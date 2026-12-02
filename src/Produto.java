@@ -1,0 +1,50 @@
+public class Produto {
+    //Atributos: Uma variavel para cada coluna da tabela produtos
+    private int id;
+    private String codigo;
+    private String descricao;
+    private double preco;
+    private int estoque;
+
+    //Construtor cria um produto ja com os dados
+    public Produto(int id, String codigo, String descricao, double preco, int estoque){
+        this.id = id;
+        this.codigo = codigo;
+        this.descricao = descricao;
+        this.preco = preco;
+        this.estoque = estoque;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public String getDescricao() {
+        return descricao;
+    }
+
+    public void setDescricao(String descricao) {
+        this.descricao = descricao;
+    }
+
+    public void setPreco(double preco) {
+        this.preco = preco;
+    }
+
+    public void setEstoque(int estoque) {
+        this.estoque = estoque;
+    }
+
+    //Getters (Get): Delvem os valores
+    public int getId() {return id;}
+    public String getCodigo() {return  codigo;}
+    public String getDescricai() {return  descricao;}
+    public double getPreco(){ return preco;}
+    public  int getEstoque() {return  estoque;}
+    
+    //Setter (Set): Alteram os valores
+    public void setCodigo(String codigo) {this.codigo = codigo;}
+    public void setDescicao(String descricao) {this.descricao = descricao;}
+    public void setpreco(Double preco) {this.preco = preco;}
+    public void setCodigo(int estoque) {this.estoque = estoque;}
+}
